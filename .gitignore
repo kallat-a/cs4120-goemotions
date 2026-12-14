@@ -1,0 +1,10 @@
+data/*.tsv
+data/*.txt
+goemotions_data/
+results/*.npy
+distilbert-goemotions/
+__pycache__/
+.ipynb_checkpoints/
+report/
+results/figures/
+.DS_Store
