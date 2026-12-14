@@ -62,3 +62,7 @@ python scripts/make_figures.py           # the two figures from the report (save
   for each final model.
 - The BiLSTM and DistilBERT results can change a bit between machines even with a fixed seed. Our
   rerun of the BiLSTM got 0.426 test macro-F1 instead of 0.438, so the report uses the notebook numbers.
+
+## Project AI Disclosure
+
+- We used AI assistance for documentation and formatting. We also sometimes saw Google's AI Overviews when searching for documentation, since they show up automatically in search results.
